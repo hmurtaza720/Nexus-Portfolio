@@ -14,7 +14,7 @@ A comprehensive frontend implementation of an Investor & Entrepreneur Collaborat
 **React 18 | Vite | Tailwind CSS | React Router v6 | Lucide Icons**
 
 ## 🌐 Live Demo
-*(Paste your new hmurtaza720 Vercel Link Here)*
+*https://nexus-portfolio-one.vercel.app/*
 
 ---
 *Developed by Syed Murtaza Hassan (@hmurtaza720).*
